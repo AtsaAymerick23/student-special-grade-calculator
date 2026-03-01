@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ICTUGradeCalculator" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary_navy</item>
+        <item name="colorPrimaryVariant">@color/navy_light</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/gold_accent</item>
+        <item name="colorOnSecondary">@color/primary_navy</item>
+        <item name="android:windowBackground">@color/cream_background</item>
+        <item name="colorError">@color/error_red</item>
+        <item name="android:statusBarColor">@color/primary_navy</item>
+        <item name="android:navigationBarColor">@color/primary_navy</item>
+    </style>
+
+    <style name="Theme.ICTUGradeCalculator.Splash" parent="Theme.ICTUGradeCalculator">
+        <item name="android:windowBackground">@color/primary_navy</item>
+        <item name="android:statusBarColor">@color/primary_navy</item>
+    </style>
+
+    <!-- Card Style -->
+    <style name="ICTUCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="android:layout_marginBottom">16dp</item>
+    </style>
+
+    <!-- Primary Button -->
+    <style name="ICTU.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/primary_navy</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+    </style>
+
+    <!-- Secondary Button -->
+    <style name="ICTU.Button.Secondary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/secondary_orange</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+    </style>
+
+    <!-- Accent Button -->
+    <style name="ICTU.Button.Accent" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/gold_accent</item>
+        <item name="android:textColor">@color/primary_navy</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <!-- TextInput Style -->
+    <style name="ICTU.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/gold_accent</item>
+        <item name="hintTextColor">@color/primary_navy</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+
+    <!-- Section Title -->
+    <style name="ICTU.Text.SectionTitle">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/primary_navy</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Card Title -->
+    <style name="ICTU.Text.CardTitle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/primary_navy</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Body Text -->
+    <style name="ICTU.Text.Body">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+</resources>

@@ -1,0 +1,2 @@
+rootProject.name = "ICTU Grade Calculator"
+include ':app'

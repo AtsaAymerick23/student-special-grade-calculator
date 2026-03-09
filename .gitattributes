@@ -1,0 +1,26 @@
+# Handle line endings automatically for files detected as text
+# and leave all binary files (images, etc.) alone.
+* text=auto
+
+# Explicitly declare text files you want to always normalize 
+# to LF when they are committed to the repo.
+*.kt      text
+*.kts     text
+*.gradle  text
+*.md      text
+*.py      text
+*.xml     text
+*.json    text
+.gitignore text
+
+# DENY CRLF on shell scripts (Very important for Linux/Mac/CI builds)
+# The gradlew script MUST use LF or it will fail on Unix systems.
+gradlew      text eol=lf
+
+# FORCE CRLF for Windows-specific batch files.
+*.bat        text eol=crlf
+
+# Denote all files that are truly binary and should not be modified.
+*.png        binary
+*.jpg        binary
+*.jar        binary
